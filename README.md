@@ -1,17 +1,41 @@
-# React + Vite
+# 😂 Jokes Viewer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and eye-catching web application for browsing curated random jokes. Built with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+### Live Demo
+[**View the live application here!**](https://jokes-viewer-nine.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Features
+- **Clean & Modern UI**: A beautiful light theme featuring soft "glassmorphic" elements, smooth gradients, and playful typography (Quicksand font).
+- **Pagination**: Browse through thousands of jokes across multiple pages with intuitive footer navigation.
+- **Copy to Clipboard**: Easily copy your favorite jokes with a single click (with toast notifications!).
+- **Elegant Data Presentation**: View real-time stats including total available jokes, total pages, and your current page via a sleek floating stats ribbon.
+- **Responsive Design**: Fully functional and beautiful on desktop, tablet, and mobile devices.
 
-## React Compiler
+### Tech Stack
+- **React 19**: Component-based UI architecture with custom hooks.
+- **Tailwind CSS v4**: Utility-first styling for rapid, beautiful UI design without writing custom CSS files.
+- **Vite**: Blazing fast frontend build tool.
+- **FreeAPI**: Integration with the `randomjokes` public API endpoint.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Getting Started
 
-## Expanding the ESLint configuration
+To run this project locally:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Jokes-Viewer
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/babitakry/Jokes-Viewer.git
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   cd "Jokes Viewer"
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to `http://localhost:5173`.
